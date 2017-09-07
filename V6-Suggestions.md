@@ -6,7 +6,7 @@ This is a bit of a brain dump, and potentially slightly disorganized. Feel free 
 * Custom annotations vs SDK native annotations in the current version feels clunky. A single Annotation component with a prop that allows you to pass in a view would be preferable over an Annotations component added into render for custom annotations, and an array passed to a prop for native.
 
 ## Polylines:
-* Having a callback for polyline onTap would be greatly desired. Right now I am doing an onTap on the MapView, then getting the coordinates for my tap location, and looping through all the known polylines coordinates in the current state, calculating the distance, and comparing against a dynamically adjusting buffer based on zoom level for more accurate behavior.
+* Having a callback for polyline onTap would be greatly desired. Right now I am doing an onTap on the MapView, then getting the coordinates for my tap location, and looping through all the known polylines coordinates in the current state, calculating the distance, and comparing against a dynamically adjusting buffer based on zoom level for more accurate behavior. In order to achieve a callout, I place a custom marker annotation on the line at the nearest coordinate to the tap, since my custom markers have custom callouts, this works, but is not extremely efficient.
 
 ## Offline Maps:
 * I really like the built-in conversion of name into the metadata in the SDK that we currently have. Would love to keep that feature.
