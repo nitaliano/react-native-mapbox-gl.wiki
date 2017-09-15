@@ -14,3 +14,6 @@ This is a bit of a brain dump, and potentially slightly disorganized. Feel free 
 
 ## MapView:
 * Working around the Android SDK's SurfaceView has always been a challenge. A built in way to support multiple MapViews displayed at once would be great and save customers a lot of boilerplate workaround code and forked repos.
+
+## Layers:
+* On Android at least, custom annotations are laggy and animations don't always work. The only way to have responsive animated annotations like on SnapChat's map is with a custom SymbolLayer. Custom annotation views can be converted to a bitmap drawn on a layer behind the scenes to avoid lag, but idk what the performance would be an how animations would work.
