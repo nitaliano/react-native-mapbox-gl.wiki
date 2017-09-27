@@ -20,3 +20,6 @@ This is a bit of a brain dump, and potentially slightly disorganized. Feel free 
 
 ## Layer Animations:
 Layer styles can be animated with ValueAnimator on Android, but how to do it from React Native? Maybe pass Animated.Value as a style prop?
+
+## Remote image urls:
+Support for remote image urls as a SymbolLayer's icon and as annotations would be great. Downloading the image in JS and passing a Bitmap to MapBox could also work but RN doesn't have great support for Bitmaps (the closest I can think of is `react-native-fetch-blob`).
