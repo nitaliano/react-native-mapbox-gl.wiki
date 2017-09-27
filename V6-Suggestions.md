@@ -17,3 +17,6 @@ This is a bit of a brain dump, and potentially slightly disorganized. Feel free 
 
 ## Layers:
 * On Android at least, custom annotations are laggy and animations don't always work. The only way to have responsive animated annotations like on SnapChat's map is with a custom SymbolLayer. Custom annotation views can be converted to a bitmap drawn on a layer behind the scenes to avoid lag, but idk what the performance would be an how animations would work.
+
+## Layer Animations:
+Layer styles can be animated with ValueAnimator on Android, but how to do it from React Native? Maybe pass Animated.Value as a style prop?
